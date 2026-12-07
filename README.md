@@ -65,7 +65,7 @@ Un commit guarda los cambios realizados en el proyecto, mientras que un pull req
 - Repositorio: [https://github.com/rojasmichell3/Proyectos_rstudio].
 - Rama de trabajo: [main].
 - Commit de análisis: [5bbeeb25162df1a0ff0c840c2e325c45fe29e715].
-- Commit final entregado: [4a11e442acf20ec6998d39bc5fce63162f74744e].
+- Commit final entregado: [a1feb4e0a74eefbc757d314665ef30a2e4dbf648].
 - Verificación de reproducibilidad: [Se clonó el repositorio en una nueva carpeta llamada Prueba_reproducibilidad, se ejecutó el archivo analisis.R y se generaron correctamente los cuatro archivos de resultados.].
 
 Organización del trabajo individual

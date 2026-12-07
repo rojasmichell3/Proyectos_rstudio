@@ -41,8 +41,9 @@ Se importó la base de datos mediante una ruta relativa y se verificaron los ide
 
 Para reproducir el análisis se debe descargar o clonar el repositorio, abrir el proyecto desde su archivo ".Rproj" y ejecutar el siguiente comando en RStudio:
 
-"source("Analisis.R")"
+"source("analisis.R")"
 
+La carpeta resultados/ no se incluye directamente en el repositorio porque está indicada en el archivo .gitignore. Sus archivos se generan automáticamente al ejecutar el script analisis.R.
 El script genera automáticamente los cuatro archivos de resultados y registra la información de la sesión utilizada.
 
 8. Respuestas individuales

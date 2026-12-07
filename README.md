@@ -67,4 +67,6 @@ Un commit guarda los cambios realizados en el proyecto, mientras que un pull req
 - Commit final entregado: [d8616c2c31a1de678e0c7351b4610a9d11c46b6d].
 - Verificación de reproducibilidad: [Se clonó el repositorio en una nueva carpeta llamada Prueba_reproducibilidad, se ejecutó el archivo analisis.R y se generaron correctamente los cuatro archivos de resultados.].
 
-Nota: El trabajo fue desarrollado individualmente. La actividad de revisión entre integrantes queda sujeta a la indicación del docente. si se generaron los cuatro archivos].
+Organización del trabajo individual
+
+El proyecto se desarrolló de manera individual. Se creó una rama independiente para registrar mejoras en la documentación y mantener organizado el historial de cambios. Los cambios realizados se guardan mediante commits para facilitar el seguimiento del trabajo.
